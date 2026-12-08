@@ -1,45 +1,7 @@
-# ==============================
-# Java / Maven / Spring Boot
-# ==============================
-target/
-*.class
-*.log
 
-# ==============================
-# Spring Boot environment
-# ==============================
-.env
-.env.*
-!.env.example
-application-local.properties
-application-local.yml
-
-# ==============================
-# Python
-# ==============================
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-.pytest_cache/
-acadex.db
-
-# ==============================
-# Node.js / React
-# ==============================
 node_modules/
-dist/
-.vite/
-
-# ==============================
-# IDE
-# ==============================
-.idea/
-*.iml
-.vscode/
-
-# ==============================
-# OS
-# ==============================
-.DS_Store
-Thumbs.db
+frontend-react/node_modules/
+target/
+backend-java/target/
+.env
+*.log
